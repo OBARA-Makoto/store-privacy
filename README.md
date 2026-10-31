@@ -48,6 +48,16 @@ English is the primary text. Japanese is a translation.
 https://github.com/OBARA-Makoto/store-privacy/blob/main/cursorbeacon/en.txt  
 https://github.com/OBARA-Makoto/store-privacy/blob/main/cursorbeacon/ja.txt
 
+## FocusAura
+
+English is the primary text. Japanese is a translation.
+
+- English: [focusaura/en.txt](focusaura/en.txt)
+- Japanese: [focusaura/ja.txt](focusaura/ja.txt)
+
+https://github.com/OBARA-Makoto/store-privacy/blob/main/focusaura/en.txt  
+https://github.com/OBARA-Makoto/store-privacy/blob/main/focusaura/ja.txt
+
 Repo home: https://github.com/OBARA-Makoto/store-privacy
 
 ## Contact

@@ -1,0 +1,63 @@
+Privacy Policy
+
+FocusAura (the “App”) respects your privacy and strives to protect personal information.
+
+This English text is the primary policy. The Japanese file is a translation.
+
+1. Collection of personal information
+
+The App does not collect personal information that identifies you.
+
+The App does not require account registration or ask you to enter personal details such as your name, address, phone number, or email address.
+
+2. How data is handled
+
+Settings (aura, neon ring, dimmer, language, startup, and related options) are stored on your computer at:
+
+%AppData%\Roaming\mobara\FocusAura\config.ini
+
+If you enable “Start with Windows,” a shortcut may be created in your Windows Startup folder (or a Store startup task when using the Microsoft Store edition).
+
+To determine the 15-day full-feature trial and optional local unlock flags, the App stores the first-launch date (and related trial flags) in the registry for that Windows user only. This data is not sent off the device by the App.
+
+If you enable debug logging in settings, a log file may be written in the same AppData folder on the device only. It is off by default.
+
+Aside from Microsoft Store purchase and license checks described below, the App does not send the data above from your device to the developer or to third-party servers.
+
+3. Window focus, display, and input
+
+The App draws visual overlays (aura, neon ring, desktop dimming) around the foreground window. To do this, it uses Windows APIs on your device only, including:
+
+- Reading which window is in the foreground and its on-screen rectangle (WinEvent hooks, GetForegroundWindow, GetWindowRect, DWM extended frame bounds where available)
+
+- Drawing transparent layered windows above the desktop
+
+- Optional “chameleon” color sampling: when enabled, the App may read a single pixel color from the screen (GetPixel) near the window edge to tint the aura. It does not capture or save screenshots, window titles, or file contents.
+
+The App does not use low-level keyboard or mouse hooks (WH_KEYBOARD_LL / WH_MOUSE_LL), keyloggers, or IME integration to read typed characters.
+
+The App does not record passwords, clipboard contents, or the text inside windows, and does not send such data to the developer or third parties.
+
+4. External services
+
+Core features work offline. The App does not use separate analytics or advertising services to collect your personal information.
+
+When you choose to purchase full features or open a store link:
+
+- Microsoft Store handles payment and license verification under Microsoft’s privacy policy. The developer does not directly receive or store payment details such as credit card numbers.
+
+- The App may open your system browser or the Store for product pages or the publisher’s public pages (for example BOOTH).
+
+5. Sharing with third parties
+
+The developer does not provide, sell, or share information obtained by the App with third parties.
+
+Microsoft may process certain information as part of Microsoft Store purchases and licensing. Please refer to Microsoft’s privacy policy for details.
+
+6. Changes to this policy
+
+This policy may be updated as needed. When changes are made, the updated policy will be made available through the App or the App’s public pages.
+
+7. Contact
+
+For questions about this policy, contact the publisher at studiomobara@gmail.com.
