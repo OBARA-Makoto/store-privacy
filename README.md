@@ -58,6 +58,14 @@ English is the primary text. Japanese is a translation.
 https://github.com/OBARA-Makoto/store-privacy/blob/main/focusaura/en.txt  
 https://github.com/OBARA-Makoto/store-privacy/blob/main/focusaura/ja.txt
 
+## Windows Refine
+
+- Japanese: [windowsrefine/ja.txt](windowsrefine/ja.txt)
+- English: [windowsrefine/en.txt](windowsrefine/en.txt)
+
+https://github.com/OBARA-Makoto/store-privacy/blob/main/windowsrefine/ja.txt  
+https://github.com/OBARA-Makoto/store-privacy/blob/main/windowsrefine/en.txt
+
 Repo home: https://github.com/OBARA-Makoto/store-privacy
 
 ## Contact
