@@ -1,0 +1,39 @@
+Privacy Policy
+
+Setora (the “App”) respects your privacy and strives to protect personal information.
+
+1. Collection of personal information
+
+The App does not collect personal information that identifies you.
+
+The App does not require account registration and does not ask you to enter personal details such as your name, address, phone number, or email address.
+
+2. How data is handled
+
+App settings, window layout, snapshots used for “restore on first launch” and similar features, and Windows setting values the App reads to show the list are processed on your computer.
+
+Configuration is saved under your user profile (for example, a config file under AppData). The App does not send this data to the developer or to third-party servers.
+
+The App changes built-in Windows settings (registry and related system storage) only according to choices you make in the list. It does not monitor or intercept keyboard or mouse input, does not log keystrokes, and does not send input content to the developer or to third parties.
+
+Aside from Microsoft Store purchase and license checks described below, the App does not connect to the internet on its own. If you choose links such as opening Windows Settings, the official website, or the Microsoft Store product page, your browser or Windows opens those destinations; that is under your control.
+
+3. External services (Microsoft Store)
+
+The App does not use analytics or advertising services for the purpose of collecting your personal information.
+
+Distribution, purchases, and license verification are handled through the Microsoft Store. Payment details, account information, and purchase history are governed by Microsoft’s services and Microsoft’s privacy policy. The App’s developer does not directly receive or store payment details such as credit card numbers.
+
+4. Sharing with third parties
+
+The developer does not provide, sell, or share information obtained by the App with third parties.
+
+However, Microsoft may process certain information as part of Microsoft Store purchases and licensing. Please refer to Microsoft’s privacy policy for details.
+
+5. Changes to this policy
+
+This policy may be updated as needed. When changes are made, the updated policy will be made available through the App or the App’s public pages.
+
+6. Contact
+
+For questions about this policy, contact Studio M.Obara Architecture at studiomobara@gmail.com.

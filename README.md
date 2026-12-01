@@ -1,4 +1,4 @@
-﻿# Store privacy policies
+# Store privacy policies
 
 Public privacy policy texts for Microsoft Store submissions (Studio M.Obara Architecture).
 
@@ -58,13 +58,15 @@ English is the primary text. Japanese is a translation.
 https://github.com/OBARA-Makoto/store-privacy/blob/main/focusaura/en.txt  
 https://github.com/OBARA-Makoto/store-privacy/blob/main/focusaura/ja.txt
 
-## Windows Refine
+## Setora
 
-- Japanese: [windowsrefine/ja.txt](windowsrefine/ja.txt)
-- English: [windowsrefine/en.txt](windowsrefine/en.txt)
+Former listing name: Windows Refine. Legacy paths: [windowsrefine/ja.txt](windowsrefine/ja.txt), [windowsrefine/en.txt](windowsrefine/en.txt).
 
-https://github.com/OBARA-Makoto/store-privacy/blob/main/windowsrefine/ja.txt  
-https://github.com/OBARA-Makoto/store-privacy/blob/main/windowsrefine/en.txt
+- Japanese: [setora/ja.txt](setora/ja.txt)
+- English: [setora/en.txt](setora/en.txt)
+
+https://github.com/OBARA-Makoto/store-privacy/blob/main/setora/ja.txt  
+https://github.com/OBARA-Makoto/store-privacy/blob/main/setora/en.txt
 
 Repo home: https://github.com/OBARA-Makoto/store-privacy
 
